@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Genius Classes | Vavol, Gandhinagar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f4f6f8;
+  color:#222;
+  overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+  background:#0b3c91;
+  color:#fff;
+  padding:22px 20px;
+  text-align:center;
+  position:relative;
+}
+header h1{margin:0;font-size:28px}
+header p{margin-top:6px;font-size:15px;font-style:italic}
+
+/* MENU BUTTON */
+.menu-btn{
+  position:absolute;
+  left:18px;
+  top:20px;
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* OVERLAY */
+#overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.4);
+  display:none;
+  z-index:900;
+}
+
+/* SIDE MENU */
+#sideMenu{
+  position:fixed;
+  top:0;
+  left:0;
+  width:50%;
+  height:100%;
+  background:#fff;
+  transform:translateX(-100%);
+  transition:.3s ease;
+  z-index:1000;
+  box-shadow:2px 0 15px rgba(0,0,0,.25);
+}
+#sideMenu .top{
+  background:#0b3c91;
+  color:#fff;
+  padding:18px;
+  font-size:18px;
+  position:relative;
+}
+#sideMenu .close{
+  position:absolute;
+  right:18px;
+  top:14px;
+  font-size:24px;
+  cursor:pointer;
+}
+#sideMenu a{
+  display:block;
+  padding:15px 25px;
+  text-decoration:none;
+  color:#222;
+  border-bottom:1px solid #eee;
+}
+
+/* CONTENT */
+main{padding-bottom:40px}
+section{
+  background:#fff;
+  max-width:950px;
+  margin:22px auto;
+  padding:30px;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+h2{
+  color:#0b3c91;
+  border-bottom:2px solid #eee;
+  padding-bottom:6px;
+}
+ul{padding-left:20px}
+li{margin:8px 0}
+
+/* VIDEO */
+.video-box{text-align:center}
+.video-box video{
+  width:100%;
+  max-width:800px;
+  border-radius:8px;
+  border:1px solid #ddd;
+}
+
+/* FOOTER */
+footer{
+  background:#0b3c91;
+  color:#fff;
+  text-align:center;
+  padding:15px;
+}
+
+@media(max-width:600px){
+  #sideMenu{width:70%}
+}
+</style>
+</head>
+
+<body>
+
+<!-- OVERLAY -->
+<div id="overlay"
+onclick="this.style.display='none';
+document.getElementById('sideMenu').style.transform='translateX(-100%)';">
+</div>
+
+<!-- SIDE MENU -->
+<div id="sideMenu">
+  <div class="top">
+    Menu
+    <span class="close"
+    onclick="document.getElementById('sideMenu').style.transform='translateX(-100%)';
+    document.getElementById('overlay').style.display='none';">✕</span>
+  </div>
+
+  <a href="index.html"
+  onclick="document.getElementById('sideMenu').style.transform='translateX(-100%)';
+  document.getElementById('overlay').style.display='none';">🏠 Home</a>
+
+  <a href="under.html">⭐ Reviews</a>
+  <a href="under.html">📍 Location</a>
+
+  <a href="#contact"
+  onclick="document.getElementById('sideMenu').style.transform='translateX(-100%)';
+  document.getElementById('overlay').style.display='none';">📞 Contact</a>
+</div>
+
+<header>
+  <span class="menu-btn"
+  onclick="document.getElementById('sideMenu').style.transform='translateX(0)';
+  document.getElementById('overlay').style.display='block';">☰</span>
+
+  <h1>GENIUS CLASSES</h1>
+  <p>Come with Confidence, Go with Trust</p>
+</header>
+
+<main>
+
+<section>
+  <h2>About Genius Classes</h2>
+  <p>
+    Genius Classes is a trusted tuition centre in Vavol, Gandhinagar,
+    providing quality education for students from Standard 1 to 12
+    (CBSE & GSEB | English & Gujarati Medium).
+  </p>
+  <p><strong>Director:</strong> Khan Sir</p>
+</section>
+
+<section>
+  <h2>Weekly Test System</h2>
+  <div class="video-box">
+    <video controls playsinline>
+      <source src="v1.mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p>Sample classroom footage showing our weekly test environment</p>
+  </div>
+</section>
+
+<section>
+  <h2>Weekly Tests & Evaluation</h2>
+  <ul>
+    <li>Weekly tests for all standards</li>
+    <li>Chapter-wise assessments</li>
+    <li>Regular doubt discussion</li>
+    <li>Progress tracking for parents</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Monthly Parents Meeting</h2>
+  <ul>
+    <li>Monthly parent–teacher meetings</li>
+    <li>Discussion on student performance</li>
+    <li>Individual guidance</li>
+    <li>Strong communication with parents</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Classes & Boards</h2>
+  <ul>
+    <li>Standard 1 to 12</li>
+    <li>CBSE Board</li>
+    <li>GSEB Board</li>
+    <li>English & Gujarati Medium</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📞 Phone / WhatsApp: Add number here</p>
+  <p>📍 Vavol, Gandhinagar, Gujarat</p>
+</section>
+
+</main>
+
+<footer>
+© 2026 Genius Classes, Vavol – Gandhinagar<br>
+Developed by <strong>Smit Patel</strong>
+</footer>
+
+</body>
+</html>
